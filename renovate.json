@@ -1,0 +1,6 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "local>marcoschuchardt-17/server-infra//renovate/standard"
+  ]
+}
